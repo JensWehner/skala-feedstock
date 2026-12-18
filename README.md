@@ -196,4 +196,5 @@ Feedstock Maintainers
 =====================
 
 * [@awvwgk](https://github.com/awvwgk/)
+* [@jenswehner](https://github.com/jenswehner/)
 
