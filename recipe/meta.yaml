@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/skala/skala-{{ version }}.tar.gz
-  sha256: 08510650fd981cb4718a7297cc222658eded563d69b97e084242633b34c34059
+  sha256: 55cd91773fabf9aeb695e7315e761bf51146885b38944c9054f321214cff4009
 
 build:
   number: 0
